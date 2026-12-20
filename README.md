@@ -87,6 +87,8 @@ To regenerate the CSVs, run `python3 tools/to_csv.py`. It needs only the standar
 - Timestamps (`created_at`) record when the database row was written, not when the audio was recorded.
 - Many paths (`/assets/...`, `mp3/1985/001A.mp3`) point to the original server and will not resolve.
 - **Old clip extractions are padded; the timestamps here are not.** The pre-cut clips once distributed as `orchive-extract.tgz` (files named like `A1_16482_1993_101B_1575184_1576785.wav`) were made by a Marsyas script that added about 200–250 ms of padding, mostly before the call. The FAU Erlangen group reported this in 2018: that example clip is 1.850 s long, but the annotation is 1.601 s. The `start_time_ms`/`end_time_ms` values in this repo are the original database timestamps and are not affected. On tape `2005_449A`, they line up with the audio to within about 0.1 s for every annotator, with no drift over the 48-minute tape. If you have the tape audio, use `tools/extract_clips.py` to cut correct clips. It names them the same way as the old extractions, so old and new clips can be matched.
+  - **If you only use the labels, this does not affect you.** Start and end times, call order and the gaps between calls are all as the annotators recorded them. Hand-drawn segments are typically accurate to about 0.1 s.
+  - **It only matters if you use the old clip files,** or results derived from them. ORCA-SPOT (Bergler et al., 2019) training data may have been built from those clips. If you compare such results against these labels, expect an offset of up to ~0.25 s.
 
 ## Audio
 
