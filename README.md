@@ -98,6 +98,12 @@ The annotations identify each clip precisely by tape side (`recordings.name`, e.
 
 Labels and tape indices from ORCA-SPOT (Bergler et al., 2019) are not included here. Those are available from that project's authors.
 
+
+## License
+
+This repository is released under the [GNU General Public License v3.0](LICENSE). That covers the annotation data, the CSVs and the scripts in `tools/`.
+
+The dissertation PDF is included for reference only and remains © Steven R. Ness, 2013. The original audio recordings belong to OrcaLab and are not covered by this license.
 ## Background reading
 
 The Orchive system and the annotation work behind this data are described in Steven Ness's PhD dissertation, which is included here as [`Ness_Steven_PhD_2013.pdf`](Ness_Steven_PhD_2013.pdf) ([UVicSpace](http://hdl.handle.net/1828/5109)). The most relevant chapters:
