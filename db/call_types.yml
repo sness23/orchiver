@@ -1,0 +1,433 @@
+--- 
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "1"
+    updated_at: 2013-03-05 13:39:28
+    name: 082204
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "2"
+    updated_at: 2013-03-05 13:39:28
+    name: A12sp
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "3"
+    updated_at: 2013-03-05 13:39:28
+    name: A25
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "4"
+    updated_at: 2013-03-05 13:39:28
+    name: A30sp
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "5"
+    updated_at: 2013-03-05 13:39:28
+    name: I15
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "6"
+    updated_at: 2013-03-05 13:39:28
+    name: I15im
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "7"
+    updated_at: 2013-03-05 13:39:28
+    name: N01
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "8"
+    updated_at: 2013-03-05 13:39:28
+    name: N02
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "9"
+    updated_at: 2013-03-05 13:39:28
+    name: N03
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "10"
+    updated_at: 2013-03-05 13:39:28
+    name: N04
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "11"
+    updated_at: 2013-03-05 13:39:28
+    name: N05
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "12"
+    updated_at: 2013-03-05 13:39:28
+    name: N07
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "13"
+    updated_at: 2013-03-05 13:39:28
+    name: N08
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "14"
+    updated_at: 2013-03-05 13:39:28
+    name: N09
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "15"
+    updated_at: 2013-03-05 13:39:28
+    name: N09sh
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "16"
+    updated_at: 2013-03-05 13:39:28
+    name: N10
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "17"
+    updated_at: 2013-03-05 13:39:28
+    name: N11
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "18"
+    updated_at: 2013-03-05 13:39:28
+    name: N12
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "19"
+    updated_at: 2013-03-05 13:39:28
+    name: N13
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "20"
+    updated_at: 2013-03-05 13:39:28
+    name: N16
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "21"
+    updated_at: 2013-03-05 13:39:28
+    name: N16s
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "22"
+    updated_at: 2013-03-05 13:39:28
+    name: N17
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "23"
+    updated_at: 2013-03-05 13:39:28
+    name: N18
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "24"
+    updated_at: 2013-03-05 13:39:28
+    name: N1AP
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "25"
+    updated_at: 2013-03-05 13:39:28
+    name: N20
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "26"
+    updated_at: 2013-03-05 13:39:28
+    name: N23
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "27"
+    updated_at: 2013-03-05 13:39:28
+    name: N24
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "28"
+    updated_at: 2013-03-05 13:39:28
+    name: N25
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "29"
+    updated_at: 2013-03-05 13:39:28
+    name: N26
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "30"
+    updated_at: 2013-03-05 13:39:28
+    name: N28
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "31"
+    updated_at: 2013-03-05 13:39:28
+    name: N29
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "32"
+    updated_at: 2013-03-05 13:39:28
+    name: N30
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "33"
+    updated_at: 2013-03-05 13:39:28
+    name: N32i
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "34"
+    updated_at: 2013-03-05 13:39:28
+    name: N32ii
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "35"
+    updated_at: 2013-03-05 13:39:28
+    name: N33
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "36"
+    updated_at: 2013-03-05 13:39:28
+    name: N34
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "37"
+    updated_at: 2013-03-05 13:39:28
+    name: N38
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "38"
+    updated_at: 2013-03-05 13:39:28
+    name: N41
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "39"
+    updated_at: 2013-03-05 13:39:28
+    name: N44
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "40"
+    updated_at: 2013-03-05 13:39:28
+    name: N45
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "41"
+    updated_at: 2013-03-05 13:39:28
+    name: N47
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "42"
+    updated_at: 2013-03-05 13:39:28
+    name: N7N8
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "43"
+    updated_at: 2013-03-05 13:39:28
+    name: N9sh
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "44"
+    updated_at: 2013-03-05 13:39:28
+    name: Ooooh
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "45"
+    updated_at: 2013-03-05 13:39:28
+    name: bark
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "46"
+    updated_at: 2013-03-05 13:39:28
+    name: crunch
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "47"
+    updated_at: 2013-03-05 13:39:28
+    name: ds
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "48"
+    updated_at: 2013-03-05 13:39:28
+    name: honk
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "49"
+    updated_at: 2013-03-05 13:39:28
+    name: ping
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "50"
+    updated_at: 2013-03-05 13:39:28
+    name: pingAP
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "51"
+    updated_at: 2013-03-05 13:39:28
+    name: squawk
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "52"
+    updated_at: 2013-03-05 13:39:28
+    name: trill
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "53"
+    updated_at: 2013-03-05 13:39:28
+    name: un
+  attributes_cache: {}
+
+- !ruby/object:CallType 
+  attributes: 
+    created_at: 2013-03-05 13:39:28
+    id: "54"
+    updated_at: 2013-03-05 13:39:28
+    name: weeawu
+  attributes_cache: {}
+

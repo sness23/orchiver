@@ -1,0 +1,225 @@
+--- 
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "1"
+    updated_at: 2013-03-05 13:39:27
+    name: A04
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "2"
+    updated_at: 2013-03-05 13:39:27
+    name: A05
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "3"
+    updated_at: 2013-03-05 13:39:27
+    name: A08
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "4"
+    updated_at: 2013-03-05 13:39:27
+    name: A11
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "5"
+    updated_at: 2013-03-05 13:39:27
+    name: A12
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "6"
+    updated_at: 2013-03-05 13:39:27
+    name: A24
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "7"
+    updated_at: 2013-03-05 13:39:27
+    name: A25
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "8"
+    updated_at: 2013-03-05 13:39:27
+    name: A30
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "9"
+    updated_at: 2013-03-05 13:39:27
+    name: A34
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "10"
+    updated_at: 2013-03-05 13:39:27
+    name: A35
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "11"
+    updated_at: 2013-03-05 13:39:27
+    name: A36
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "12"
+    updated_at: 2013-03-05 13:39:27
+    name: AI
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "13"
+    updated_at: 2013-03-05 13:39:27
+    name: B07
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "14"
+    updated_at: 2013-03-05 13:39:27
+    name: C
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "15"
+    updated_at: 2013-03-05 13:39:27
+    name: C06
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "16"
+    updated_at: 2013-03-05 13:39:27
+    name: C10
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "17"
+    updated_at: 2013-03-05 13:39:27
+    name: D
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "18"
+    updated_at: 2013-03-05 13:39:27
+    name: G
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "19"
+    updated_at: 2013-03-05 13:39:27
+    name: G03
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "20"
+    updated_at: 2013-03-05 13:39:27
+    name: G17
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "21"
+    updated_at: 2013-03-05 13:39:27
+    name: H
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "22"
+    updated_at: 2013-03-05 13:39:27
+    name: I1
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "23"
+    updated_at: 2013-03-05 13:39:27
+    name: I11
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "24"
+    updated_at: 2013-03-05 13:39:27
+    name: I15
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "25"
+    updated_at: 2013-03-05 13:39:27
+    name: I18
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "26"
+    updated_at: 2013-03-05 13:39:27
+    name: I31
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "27"
+    updated_at: 2013-03-05 13:39:27
+    name: I33
+  attributes_cache: {}
+
+- !ruby/object:CallMatriline 
+  attributes: 
+    created_at: 2013-03-05 13:39:27
+    id: "28"
+    updated_at: 2013-03-05 13:39:27
+    name: R
+  attributes_cache: {}
+
